@@ -1,0 +1,3 @@
+[submodule "MscrmTools.Xrm.Connection"]
+	path = MscrmTools.Xrm.Connection
+	url = https://github.com/connorwagnerwinonait/MscrmTools.Xrm.Connection.git

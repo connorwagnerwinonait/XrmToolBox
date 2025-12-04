@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.13.35919.96 d17.13
+VisualStudioVersion = 17.13.35919.96
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XrmToolBox", "XrmToolBox\XrmToolBox.csproj", "{328D55BE-8B9A-4087-A5C2-9FBAF623F54B}"
 EndProject
@@ -24,6 +24,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Commands", "Commands", "{02
 	ProjectSection(SolutionItems) = preProject
 		Commands\NugetCleanup.Command.xml = Commands\NugetCleanup.Command.xml
 	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "McTools.Xrm.Connection", "MscrmTools.Xrm.Connection\McTools.Xrm.Connection\McTools.Xrm.Connection.csproj", "{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "McTools.Xrm.Connection.WinForms", "MscrmTools.Xrm.Connection\McTools.Xrm.Connection.WinForms\McTools.Xrm.Connection.WinForms.csproj", "{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -88,6 +92,30 @@ Global
 		{626AEBA8-4315-4D82-B8B9-B94200FD7589}.Release|Mixed Platforms.Build.0 = Release|Any CPU
 		{626AEBA8-4315-4D82-B8B9-B94200FD7589}.Release|x86.ActiveCfg = Release|Any CPU
 		{626AEBA8-4315-4D82-B8B9-B94200FD7589}.Release|x86.Build.0 = Release|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Debug|x86.Build.0 = Debug|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Release|x86.ActiveCfg = Release|Any CPU
+		{C3824C2C-6E2E-4FDE-A2AA-229BBC7C3B1F}.Release|x86.Build.0 = Release|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Debug|Mixed Platforms.ActiveCfg = Debug|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Debug|Mixed Platforms.Build.0 = Debug|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Debug|x86.Build.0 = Debug|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Release|Mixed Platforms.ActiveCfg = Release|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Release|Mixed Platforms.Build.0 = Release|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Release|x86.ActiveCfg = Release|Any CPU
+		{EEB5C09F-CEC6-4FB5-87B5-AE61AE89C9EB}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -96,8 +124,8 @@ Global
 		{5BF1E228-F898-40CF-B8FB-8412D8C81CFF} = {1A7814D2-1185-484E-92CC-7DD71DDE6488}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		BuildVersion_ConfigurationName = Release
 		SolutionGuid = {5CC3AFE2-F092-40F3-A540-539389A045B6}
+		BuildVersion_ConfigurationName = Release
 	EndGlobalSection
 	GlobalSection(CodealikeProperties) = postSolution
 		SolutionGuid = 2bf66b53-ea6f-433b-b455-00e70ee33cd0

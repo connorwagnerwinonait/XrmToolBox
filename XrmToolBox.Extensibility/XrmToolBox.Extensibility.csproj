@@ -284,9 +284,6 @@
     <PackageReference Include="Microsoft.Web.Xdt">
       <Version>7.0.0-preview.22423.2</Version>
     </PackageReference>
-    <PackageReference Include="MscrmTools.Xrm.Connection">
-      <Version>1.2025.9.64</Version>
-    </PackageReference>
     <PackageReference Include="Newtonsoft.Json">
       <Version>13.0.3</Version>
     </PackageReference>
@@ -335,6 +332,12 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Success.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MscrmTools.Xrm.Connection\McTools.Xrm.Connection\McTools.Xrm.Connection.csproj">
+      <Project>{c3824c2c-6e2e-4fde-a2aa-229bbc7c3b1f}</Project>
+      <Name>McTools.Xrm.Connection</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
